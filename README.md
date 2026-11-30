@@ -1,90 +1,81 @@
-&#x20;\<div align="center">
 
-# ZUBAIR ALI
+# 👋 Hi, I'm Zubair Ali
 
-### ⚡ ASPIRING DEVOPS ENGINEER
+### ⚡ ASPIRING DEVOPS ENGINEER | CLOUD | AUTOMATION
 
-**Software Engineering Graduate | Cloud & Automation Enthusiast**
+**Software Engineering Graduate | Cloud & Infrastructure Enthusiast**
 
 Building reliable infrastructure. Automating deployments. Learning by doing.
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Linux+%7C+Docker+%7C+AWS;CI%2FCD+%7C+Terraform+%7C+Kubernetes;Automating+the+Future+with+DevOps](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=17\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=550\&lines=Linux+%7C+Docker+%7C+AWS;CI%2FCD+%7C+Terraform+%7C+Kubernetes;Automating+the+Future+with+DevOps)" />
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Linux+%7C+Docker+%7C+AWS;CI%2FCD+%7C+Terraform+%7C+Kubernetes;Automating+the+Future+with+DevOps)
 
-
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/zubairalighafoor)
 
 ---
 
 ## 👨‍💻 ABOUT ME
 
-Hello! I'm Zubair, a Software Engineering graduate interested in DevOps Engineering, Cloud Computing, and Infrastructure Automation.
-
-I enjoy building projects, solving technical problems, and learning modern technologies.
+Hello! I'm Zubair, a Software Engineering graduate passionate about DevOps Engineering, Cloud Computing, and Infrastructure Automation.
 
 - 🎓 BS Software Engineering
 - ☁️ Exploring Cloud & DevOps Engineering
-- 🐳 Practising Docker and containerization
-- ⚙️ Learning CI/CD automation
-- 🚀 Building hands-on infrastructure projects
-- 🎯 Career goal: DevOps / Cloud Engineer
+- 🐳 Learning Docker and containerization
+- ⚙️ Building CI/CD automation workflows
+- 🚀 Developing practical infrastructure projects
+- 🎯 Goal: Become a professional DevOps / Cloud Engineer
 
 ---
 
-## 🛠️ TECHNOLOGY STACK
+## 🛠️ TECH STACK
 
-### Operating Systems & Development
+**Operating Systems & Version Control**
 
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 
+**DevOps & Cloud**
 
-\
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
+**Scripting & Monitoring**
 
-### DevOps & Cloud
-
-
-
-
-\
-
-
-### Scripting & Monitoring
-
-
-
-\
-
-
----
-
-## 🚀 FEATURED DEVOPS PROJECTS
-
-| Project               | Description                            | Technology          |
-| --------------------- | -------------------------------------- | ------------------- |
-| Linux Automation      | Server administration and Bash scripts | Linux, Bash         |
-| Docker Application    | Containerized web application          | Docker              |
-| CI/CD Pipeline        | Automated build and deployment         | GitHub Actions      |
-| AWS Infrastructure    | Cloud infrastructure provisioning      | AWS, Terraform      |
-| Kubernetes Deployment | Application orchestration              | Kubernetes          |
-| Monitoring System     | Infrastructure monitoring dashboard    | Prometheus, Grafana |
-
-*Project repositories will be linked here as they are completed.*
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 🚀 FEATURED PROJECTS
 
-\<div align="center">
+| Project | Description | Technologies |
+|---|---|---|
+| 🐧 Linux Automation | Server administration and Bash scripts | Linux, Bash |
+| 🐳 Docker Application | Containerized web application | Docker |
+| ⚙️ CI/CD Pipeline | Automated build and deployment | GitHub Actions |
+| ☁️ AWS Infrastructure | Cloud infrastructure provisioning | AWS, Terraform |
+| ☸️ Kubernetes Deployment | Application orchestration | Kubernetes |
+| 📊 Monitoring System | Infrastructure monitoring | Prometheus, Grafana |
 
-\<img width="95%" src="[https://github-readme-stats.vercel.app/api?username=zubairalighafoor&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=zubairalighafoor\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-
-\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=zubairalighafoor&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=zubairalighafoor\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+*Project links will be added as projects are completed.*
 
 ---
 
-## 🎯 CURRENT LEARNING JOURNEY
+## 📊 GITHUB STATISTICS
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=zubairalighafoor&show_icons=true&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=zubairalighafoor&theme=tokyonight&hide_border=true)
+
+---
+
+## 🎯 MY LEARNING ROADMAP
 
 - [ ] Linux Administration
 - [ ] Git & GitHub
@@ -97,17 +88,11 @@ I enjoy building projects, solving technical problems, and learning modern techn
 
 ---
 
-## 🤝 LET'S CONNECT
+## 🤝 CONNECT WITH ME
 
-\<div align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/zubairalighafoor)
 
-I'm always interested in connecting with developers, DevOps professionals, and cloud enthusiasts.
-
-
-
-**Building skills. Creating projects. Growing every day.**
-
-\</div>
+**💡 Building skills. Creating projects. Growing every day.**
 
 
 <!--
